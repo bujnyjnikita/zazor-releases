@@ -1,6 +1,14 @@
 # История Zazor · Windows x64
 
-[Скачать 0.8.1 Alpha](https://github.com/bujnyjnikita/zazor-releases/releases/tag/v0.8.1-alpha) · [Все релизы GitHub](https://github.com/bujnyjnikita/zazor-releases/releases)
+[Скачать 0.8.2 Alpha](https://github.com/bujnyjnikita/zazor-releases/releases/tag/v0.8.2-alpha) · [Все релизы GitHub](https://github.com/bujnyjnikita/zazor-releases/releases)
+
+## 0.8.2 Alpha
+
+- На Windows 10 с системным curl на Schannel недоступный TLS 1.3 больше не мешает получить рекомендацию. При подтверждённом ограничении учитываются 24 HTTPS-запроса вместо 36. Одна ошибка curl 35 не исключает режим.
+- Сначала учитываются успешные ответы YouTube и Discord, затем остальных основных сайтов, доля HTTP-ответов и медиана времени проверки. Если рекомендации нет, приложение объясняет причину.
+- Исправлена версия в выгружаемом журнале.
+
+**После обновления** откройте «Проверка» → «Проверить все профили» → «Начать». Старые замеры не меняются. Автоматических проверок нет.
 
 ## 0.8.1 Alpha
 
