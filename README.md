@@ -2,7 +2,11 @@
 
 Портативное приложение для управления профилями Flowseal 2.0.0 на Windows x64.
 
-**[Скачать v0.8.0 Alpha · Windows x64](https://raw.githubusercontent.com/bujnyjnikita/zazor-releases/refs/tags/v0.8.0-alpha/zazor-0.8.0-alpha-x64.zip)** · [Все релизы](https://github.com/bujnyjnikita/zazor-releases/releases)
+**[Скачать v0.8.1 Alpha · Windows x64](https://raw.githubusercontent.com/bujnyjnikita/zazor-releases/refs/tags/v0.8.1-alpha/zazor-0.8.1-alpha-x64.zip)** · [Все релизы](https://github.com/bujnyjnikita/zazor-releases/releases) · [История изменений](https://github.com/bujnyjnikita/zazor-releases/blob/main/CHANGELOG.md)
+
+[Обзор версии и скриншоты](https://github.com/bujnyjnikita/zazor-releases/releases/tag/v0.8.1-alpha)
+
+![Главная](screens/081/home.png)
 
 Распакуйте весь ZIP в папку с доступом на запись. Запустите zazor.exe с обычными правами. Требуется Microsoft Edge WebView2 Runtime. Для перехода со старой версии завершите программу через меню трея, если оно доступно и скопируйте прежнюю папку data целиком в новую папку. Сохраните прежнюю сборку до проверки.
 
